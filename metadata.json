@@ -1,0 +1,6 @@
+{
+  "name": "Administrasi Guru & KPI - MA Raudlatut Tholibin",
+  "description": "Sistem Administrasi Guru, Perangkat Ajar, dan Evaluasi Kinerja (KPI) Terpadu MA Raudlatut Tholibin Pakis - Tayu - Pati.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
