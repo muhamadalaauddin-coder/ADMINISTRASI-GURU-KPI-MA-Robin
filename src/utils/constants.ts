@@ -6,6 +6,7 @@ export const MADRASAH_INFO = {
   tagline: 'Administrasi Guru & Sistem Key Performance Indicator (KPI)',
   logoUrl: '/public/assets/aistudio/WhatsApp_Image_2026-04-24_at_10.54.34_065ee91c.jpeg',
   address: 'Jl. Pakis - Tayu Km. 03 Pakis, Kec. Tayu, Kab. Pati, Jawa Tengah',
+  builder: 'Muhamad Alaa Uddin, M.Pd',
   defaultAdminUsername: 'admin',
   defaultAdminPassword: '12345678',
 };

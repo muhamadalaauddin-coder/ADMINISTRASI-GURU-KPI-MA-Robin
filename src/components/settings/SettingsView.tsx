@@ -18,7 +18,7 @@ import {
   exportDatabaseJSON,
   importDatabaseJSON,
 } from '../../utils/storage';
-import { SEMESTER_OPTIONS, TAHUN_AJARAN_OPTIONS } from '../../utils/constants';
+import { SEMESTER_OPTIONS, TAHUN_AJARAN_OPTIONS, MADRASAH_INFO } from '../../utils/constants';
 
 interface SettingsViewProps {
   session: AuthSession;
@@ -322,6 +322,18 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
             <RefreshCw className="w-3.5 h-3.5" />
             Reset ke Data Awal
           </button>
+        </div>
+      </div>
+
+      {/* App & Builder Info Card */}
+      <div className="bg-white border border-slate-200 rounded-2xl p-5 shadow-xs space-y-2 text-xs">
+        <h4 className="font-bold text-slate-900 text-sm">Tentang Sistem & Pengembang</h4>
+        <p className="text-slate-600 leading-relaxed text-[11px]">
+          Sistem Digital Terpadu Administrasi Guru, Perangkat Ajar & Evaluasi Kinerja (KPI) {MADRASAH_INFO.name} {MADRASAH_INFO.subName}.
+        </p>
+        <div className="pt-2 border-t border-slate-100 flex flex-col sm:flex-row sm:items-center justify-between gap-1 text-[11px]">
+          <span className="text-slate-500">Website Builder / Pengembang Sistem:</span>
+          <span className="font-bold text-emerald-800 font-sans">{MADRASAH_INFO.builder}</span>
         </div>
       </div>
     </div>

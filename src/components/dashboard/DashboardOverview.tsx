@@ -111,9 +111,16 @@ export const DashboardOverview: React.FC<DashboardOverviewProps> = ({
 
   return (
     <div className="space-y-6">
-      {/* Hero Welcome Card */}
-      <div className="bg-linear-to-r from-emerald-950 via-slate-900 to-slate-950 text-white rounded-3xl p-6 sm:p-8 shadow-xs border border-emerald-900/40 relative overflow-hidden">
-        <div className="absolute -right-10 -bottom-10 opacity-10 pointer-events-none">
+      {/* Hero Welcome Card with Serene Madrasah Background */}
+      <div
+        className="rounded-3xl p-6 sm:p-8 shadow-sm border border-emerald-900/40 relative overflow-hidden bg-cover bg-center text-white"
+        style={{
+          backgroundImage: "url('/src/assets/images/bg_madrasah_sejuk_1798378838636.jpg')",
+        }}
+      >
+        <div className="absolute inset-0 bg-gradient-to-r from-slate-950/95 via-slate-950/85 to-emerald-950/70" />
+
+        <div className="absolute -right-10 -bottom-10 opacity-15 pointer-events-none">
           <img
             src={MADRASAH_INFO.logoUrl}
             alt="Emblem"

@@ -7,7 +7,7 @@ import {
   getSettings,
   getGurus,
 } from './utils/storage';
-import { MODULES } from './utils/constants';
+import { MODULES, MADRASAH_INFO } from './utils/constants';
 import { AuthPage } from './components/auth/AuthPage';
 import { Navbar } from './components/layout/Navbar';
 import { Sidebar } from './components/layout/Sidebar';
@@ -188,6 +188,16 @@ export default function App() {
           )}
         </main>
       </div>
+
+      {/* App Footer */}
+      <footer className="border-t border-slate-200 bg-white py-3 px-6 text-xs text-slate-500 no-print">
+        <div className="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2">
+          <span>&copy; {new Date().getFullYear()} {MADRASAH_INFO.name} {MADRASAH_INFO.subName}</span>
+          <span className="text-slate-600">
+            Website Builder: <strong className="text-emerald-800">{MADRASAH_INFO.builder}</strong>
+          </span>
+        </div>
+      </footer>
 
       {/* Global Modals */}
       {isChangePasswordOpen && (

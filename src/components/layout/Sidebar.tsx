@@ -20,7 +20,7 @@ import {
   BarChart3,
 } from 'lucide-react';
 import { AuthSession, GuruUser, ModuleKey } from '../../types';
-import { MODULES } from '../../utils/constants';
+import { MODULES, MADRASAH_INFO } from '../../utils/constants';
 
 interface SidebarProps {
   session: AuthSession;
@@ -251,9 +251,13 @@ export const Sidebar: React.FC<SidebarProps> = ({
       </div>
 
       {/* Footer Info in Sidebar */}
-      <div className="pt-4 border-t border-slate-100 text-[11px] text-slate-400">
-        <p className="font-semibold text-slate-600">MA Raudlatut Tholibin</p>
-        <p>Pakis - Tayu - Pati</p>
+      <div className="pt-3 border-t border-slate-100 text-[11px] text-slate-500 space-y-1">
+        <p className="font-semibold text-slate-700">{MADRASAH_INFO.name}</p>
+        <p className="text-[10px] text-slate-400">{MADRASAH_INFO.subName}</p>
+        <div className="pt-1.5 border-t border-slate-100 text-[10px] text-emerald-800 leading-tight">
+          <span className="text-slate-400 block">Website Builder:</span>
+          <span className="font-semibold text-slate-700">{MADRASAH_INFO.builder}</span>
+        </div>
       </div>
     </aside>
   );

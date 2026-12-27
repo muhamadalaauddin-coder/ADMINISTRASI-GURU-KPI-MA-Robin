@@ -258,7 +258,15 @@ export const AuthPage: React.FC<AuthPageProps> = ({ onLoginSuccess }) => {
   };
 
   return (
-    <div className="min-h-screen bg-linear-to-br from-emerald-950 via-slate-900 to-slate-950 flex flex-col justify-between text-slate-100">
+    <div
+      className="min-h-screen bg-cover bg-center bg-fixed flex flex-col justify-between text-slate-100 relative"
+      style={{
+        backgroundImage: "url('/src/assets/images/bg_madrasah_sejuk_1798378838636.jpg')",
+      }}
+    >
+      {/* Soft and Peaceful Atmospheric Overlay */}
+      <div className="absolute inset-0 bg-gradient-to-b from-slate-950/85 via-emerald-950/75 to-slate-950/90 backdrop-blur-[2px] pointer-events-none" />
+
       {/* Forced Password Modal */}
       {pendingGuruUser && (
         <ForceChangePasswordModal
@@ -268,7 +276,7 @@ export const AuthPage: React.FC<AuthPageProps> = ({ onLoginSuccess }) => {
       )}
 
       {/* Header Bar */}
-      <header className="border-b border-emerald-900/30 px-6 py-4 flex items-center justify-between">
+      <header className="relative z-10 border-b border-emerald-900/40 px-6 py-4 flex items-center justify-between bg-slate-950/40 backdrop-blur-md">
         <div className="flex items-center gap-3">
           <img
             src={MADRASAH_INFO.logoUrl}
@@ -295,7 +303,7 @@ export const AuthPage: React.FC<AuthPageProps> = ({ onLoginSuccess }) => {
       </header>
 
       {/* Main Content Area */}
-      <main className="flex-1 flex items-center justify-center p-4 sm:p-6 lg:p-8">
+      <main className="relative z-10 flex-1 flex items-center justify-center p-4 sm:p-6 lg:p-8">
         <div className="max-w-5xl w-full grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
           {/* Left Column: Madrasah Information & KPI Highlights */}
           <div className="lg:col-span-6 space-y-6 hidden lg:block">
@@ -728,8 +736,13 @@ export const AuthPage: React.FC<AuthPageProps> = ({ onLoginSuccess }) => {
       </main>
 
       {/* Footer */}
-      <footer className="border-t border-emerald-950 px-6 py-3 text-center text-xs text-slate-400">
-        &copy; {new Date().getFullYear()} {MADRASAH_INFO.name} {MADRASAH_INFO.subName}. Sistem Terpadu Administrasi & KPI Guru Madrasah.
+      <footer className="relative z-10 border-t border-emerald-900/40 bg-slate-950/60 backdrop-blur-md px-6 py-3.5 text-center text-xs text-slate-400 space-y-1">
+        <div>
+          &copy; {new Date().getFullYear()} {MADRASAH_INFO.name} {MADRASAH_INFO.subName}. Sistem Terpadu Administrasi & KPI Guru Madrasah.
+        </div>
+        <div className="text-[11px] text-emerald-400 font-medium">
+          Website Builder: <span className="text-white font-semibold">{MADRASAH_INFO.builder}</span>
+        </div>
       </footer>
     </div>
   );
